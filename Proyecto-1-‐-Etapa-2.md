@@ -7,5 +7,5 @@
 # Lista de entregables
 
 * Documento
-* [Video] `https://youtu.be/3Zmlz3V7ZEg`
+* [Video](https://youtu.be/3Zmlz3V7ZEg)
 
